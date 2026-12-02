@@ -2,7 +2,7 @@
 
 <img src="https://camo.githubusercontent.com/371a3bbae1297d47d50006f91fdc0f51f0060b62dbbddbdba1b1b1438bc0f80d/68747470733a2f2f6d617275663030312d6d742e6769746875622e696f2f5072656d69756d2d44656c69766572792f7765622e676966" alt="GitHub Image" width="1300" />
 <h1 align="center">Hi 👋, I'm Sweta Madhu</h1>
-<h3 align="center">I am a passionate Data Analyst from India with a knack for transforming raw data into meaningful insights and actionable business solutions. I thrive on solving complex problems, uncovering hidden trends, and leveraging tools like Python, SQL, Excel, and Power BI to drive data-driven decision-making.</h3>
+<h3 align="center">I am a passionate Data Analyst from India with a knack for transforming raw data into meaningful insights and actionable business solutions. I thrive on solving complex problems, uncovering hidden trends, and leveraging tools like Python, SQL, Excel, and Power BI to drive data-driven decision-making</h3>
 <img align="right" alt="Coding" width="300" src="https://i.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" />
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=swetamadhu&label=Profile%20views&color=0e75b6&style=flat" alt="swetamadhu" /> </p>
