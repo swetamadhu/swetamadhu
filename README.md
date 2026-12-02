@@ -7,11 +7,12 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=swetamadhu&label=Profile%20views&color=0e75b6&style=flat" alt="swetamadhu" /> </p>
 
-- 🔭 I’m currently working on **Blog app**
+- 🔭 I’m currently working on **Equity Market Intelligence: 25-Year Performance and
+Risk Analytics Stock**
 
-- 🌱 I’m currently learning **React Js, Express Js and MongoDb**
+- 🌱 I’m currently learning **Excel Advanced, SQL, Python, and PowerBI**
 
-- 💬 Ask me about **MERN stack and DSA**
+- 💬 Ask me about ** Data Analysis **
 
 - 📫 How to reach me **swetamadhu9973@gmail.com**
 
